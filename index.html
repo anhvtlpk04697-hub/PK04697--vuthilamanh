@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lâm Anh | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar glass">
+            <div class="logo">LAMANH<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#" class="nav-item active" data-target="home">Trang chủ</a></li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Khám phá <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content glass">
+                        <a href="#" class="nav-item" data-target="about">Giới thiệu</a>
+                        <a href="#" class="nav-item" data-target="skills">Kỹ năng</a>
+                        <a href="#" class="nav-item" data-target="projects">Dự án</a>
+                    </div>
+                </li>
+                <li><a href="#" class="nav-item" data-target="contact">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="content-area">
+        <section id="home" class="page active">
+            <div class="hero-content">
+                <div class="glitch-wrapper">
+                    <h1 class="glitch" data-text="Vũ Thị Lâm Anh">Vũ Thị Lâm Anh</h1>
+                </div>
+                <p class="subtitle">MSSV: PK04697 | CNTT - Ứng dụng phần mềm</p>
+                <div class="hero-btns">
+                    <button class="btn primary nav-item" data-target="projects">Xem dự án</button>
+                    <a href="mailto:lamanh.pk04697@gmail.com" class="btn outline">Kết nối ngay</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="page">
+            <div class="container">
+                <h2 class="section-title">Về Bản Thân</h2>
+                <div class="about-grid">
+                    <div class="about-text glass">
+                        <h3>Tôi là ai?</h3>
+                        <p>Chào bạn! Mình là một sinh viên ngành CNTT đầy nhiệt huyết. Với mã số sinh viên <strong>PK04697</strong>, mình đang tập trung nghiên cứu về ứng dụng phần mềm và phát triển giao diện người dùng chuyên nghiệp.</p>
+                        <ul class="personal-info">
+                            <li><strong>Học vấn:</strong> FPT Polytechnic</li>
+                            <li><strong>Định hướng:</strong> Frontend Developer / Software Engineer</li>
+                            <li><strong>Sở thích:</strong> Code, UI Design & Technology</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="page">
+            <div class="container">
+                <h2 class="section-title">Kỹ Năng & Công Cụ</h2>
+                <div class="skills-grid">
+                    <div class="skill-category glass">
+                        <i class="fas fa-laptop-code"></i>
+                        <h4>Frontend</h4>
+                        <p>HTML5, CSS3, JavaScript (ES6+)</p>
+                    </div>
+                    <div class="skill-category glass">
+                        <i class="fas fa-database"></i>
+                        <h4>Phần mềm & DB</h4>
+                        <p>SQL Server, Quản trị hệ thống</p>
+                    </div>
+                    <div class="skill-category glass">
+                        <i class="fas fa-pen-nib"></i>
+                        <h4>Thiết kế</h4>
+                        <p>Figma, UI/UX Cơ bản</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="page">
+            <div class="container">
+                <h2 class="section-title">Dự Án Nổi Bật</h2>
+                <div class="project-grid">
+                    <div class="project-card glass">
+                        <div class="proj-img"><img src="https://macservice.vn/wp-content/uploads/2019/07/hinh-anh-IT-service-la-gi-2.jpg" alt="Dự án 1"></div>
+                        <div class="proj-info">
+                             
+                            <h4>Personal Portfolio</h4>
+                            <p>Website giới thiệu bản thân với hiệu ứng Glassmorphism hiện đại.</p>
+                            <span class="tag">HTML/CSS</span>
+                        </div>
+                    </div>
+                    <div class="project-card glass">
+                        <div class="proj-img"><img src="https://cellphones.com.vn/sforum/figma-plugin" alt="Dự án 2"></div>
+                        <div class="proj-info">
+                            <h4>Music Streaming UI</h4>
+                            <p>Giao diện ứng dụng nghe nhạc trực tuyến tối giản.</p>
+                            <span class="tag">Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="page">
+            <div class="container">
+                <div class="contact-wrapper glass">
+                    <h2>Gửi lời nhắn cho Lâm Anh</h2>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <input type="text" placeholder="Tên của bạn" required>
+                            <input type="email" placeholder="Email của bạn" required>
+                        </div>
+                        <textarea placeholder="Bạn đang nghĩ gì?" rows="5"></textarea>
+                        <button type="submit" class="btn primary">Gửi Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Vũ Thị Lâm Anh - PK04697</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
